@@ -1,5 +1,6 @@
 # Defective Parking Functions on Random Trees and Mappings (Lean 4 & Analytic)
 
+[![Verify Lean 4](https://github.com/sntntHb/defective-tree-parking-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/defective-tree-parking-lean4/actions/workflows/verify.yml)
 [![unsolved-science PR #4388](https://img.shields.io/badge/unsolved--science-PR%20%234388-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4388)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0%20(Init--only)-brightgreen)](#lean-4-axiom-audit)
 
