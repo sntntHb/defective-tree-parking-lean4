@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Defective Parking Functions on Random Trees and Mappings in Lean 4"
+authors:
+  - alias: sntntHb
+repository-code: "https://github.com/sntntHb/defective-tree-parking-lean4"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - parking functions
+  - random trees
+  - random mappings
+  - analytic combinatorics
+  - Lean 4
+  - formal verification
+references:
+  - type: article
+    title: "Short survey of results and open problems for parking problems on random trees"
+    authors:
+      - family-names: Srakar
+        given-names: Andrej
+    year: 2025
+    identifiers:
+      - type: arxiv
+        value: "2505.15826"

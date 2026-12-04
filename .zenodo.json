@@ -1,0 +1,26 @@
+{
+  "title": "Defective Parking Functions on Random Trees and Mappings: Resolution of Lackner-Panholzer Open Problem (5) (arXiv:2505.15826, FORM-21022) in Lean 4",
+  "upload_type": "software",
+  "description": "Formal (pure Lean 4 v4.36.0, Init-only) and analytic resolution of Open Problem (5) of Lackner and Panholzer (2016), as highlighted in A. Srakar, \"Short survey of results and open problems for parking problems on random trees\" (arXiv:2505.15826; Unsolved Science FORM-21022): mapping-tree trajectory equivalence M(n,m,k) = n F(n,m,k), trivariate EGF closed form, and subcritical defect law.",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "parking functions",
+    "random trees",
+    "random mappings",
+    "analytic combinatorics",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2505.15826",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
