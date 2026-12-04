@@ -1,6 +1,9 @@
 # Defective Parking Functions on Random Trees and Mappings (Lean 4 & Analytic)
 
-Formal and analytic resolution of **Open Problem (5)** of Lackner and Panholzer (2016), highlighted in Andrej Srakar, *Short survey of results and open problems for parking problems on random trees* (`arXiv:2505.15826`, lines 662–667 and 962–970; Catalog ID `FORM-21022`).
+[![unsolved-science PR #4388](https://img.shields.io/badge/unsolved--science-PR%20%234388-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4388)
+[![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0%20(Init--only)-brightgreen)](#lean-4-axiom-audit)
+
+Formal and analytic resolution of **Open Problem (5)** of Lackner and Panholzer (2016), highlighted in Andrej Srakar, *Short survey of results and open problems for parking problems on random trees* (`arXiv:2505.15826`, lines 662–667 and 962–970; Catalog ID `FORM-21022`; submitted via [`Okidoki9903/unsolved-science#4388`](https://github.com/Okidoki9903/unsolved-science/pull/4388)).
 
 ## Scope & Main Results
 
