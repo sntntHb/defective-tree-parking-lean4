@@ -5,6 +5,15 @@ authors:
   - alias: sntntHb
 repository-code: "https://github.com/sntntHb/defective-tree-parking-lean4"
 license: MIT
+version: "1.0.0"
+doi: "10.5281/zenodo.24832149"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24832149"
+    description: "Zenodo archive of v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.24832146"
+    description: "Zenodo concept DOI (all versions)"
 date-released: 2026-12-04
 keywords:
   - parking functions
